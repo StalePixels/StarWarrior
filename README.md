@@ -4,6 +4,16 @@ A mod of the Spectrum game Star Warrior, by John Edwards, for the ZX Spectrum Ne
 
 <img src="docs/screenshots/title.png" width="256" height="192" alt="The title"> <img src="docs/screenshots/ships.png" width="256" height="192" alt="Level 2: the ship fires at green enemy ships"> <img src="docs/screenshots/maze.png" width="256" height="192" alt="The maze: the man, the alien and the crystal">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Star Warrior Enhancer](https://spun.nextbestnetwork.com/catalogue/vs86hn). On a Next with SPUN:
+
+```
+.spun get vs86hn
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/vs86hn/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/star_warrior](https://www.stalepixels.com/dev/spooge/star_warrior/).
+
 ## Start it
 
 Open `StarWarrior.nex` in the NextZXOS Browser. A key ends the Stale Pixels splash early. The first run downloads the original tape file through the Next's WiFi and saves it as `Star Warrior (Currys).tzx`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
