@@ -1,0 +1,35 @@
+# The joystick keys, then a game with no keys to its end, and the title again.
+put $SW_NEX /sw/StarWarrior.nex
+put $SW_TAPE /sw/TAPE.TZX
+autostart CD "/sw"
+autostart MOVE "TAPE.TZX" TO "Star Warrior (Currys).tzx"
+autostart .nexload StarWarrior.nex
+no-network
+mame -nothrottle
+map $SW_MAP
+steps
+wait basic 40
+noreset machine
+wait var _front 01
+press j
+wait var _front 02
+release j
+check var _joystick 08
+press s
+wait var _front 00
+release s
+wait var _s+10 00
+press 7
+wait var _s+14 80
+release 7
+press 6
+wait var _s+14 7a
+release 6
+press 0
+wait var _s+15 01
+release 0
+limit 200
+wait var _s+10 07
+snap end
+wait var _front 02
+check var _s+7 00 ?? ?? ?? 01

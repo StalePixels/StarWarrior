@@ -1,0 +1,21 @@
+# A key ends the splash early.
+put $SW_NEX /sw/StarWarrior.nex
+put $SW_TAPE /sw/TAPE.TZX
+autostart CD "/sw"
+autostart MOVE "TAPE.TZX" TO "Star Warrior (Currys).tzx"
+autostart .nexload StarWarrior.nex
+no-network
+mame -nothrottle
+map $SW_MAP
+steps
+wait basic 40
+noreset machine
+limit 3
+wait nextreg 15 03
+snap start
+press {SPACE}
+wait nextreg 15 00
+release {SPACE}
+limit 30
+wait var _front 01
+check var _scenes_bad 00

@@ -1,0 +1,39 @@
+# The start-up, both menus, a game, the hold, and the end by SPACE.
+put $SW_NEX /sw/StarWarrior.nex
+put $SW_TAPE /sw/TAPE.TZX
+autostart CD "/sw"
+autostart MOVE "TAPE.TZX" TO "Star Warrior (Currys).tzx"
+autostart .nexload StarWarrior.nex
+no-network
+mame -nothrottle
+map $SW_MAP
+steps
+wait basic 40
+noreset machine
+wait var _front 01
+check var _scenes_bad 00
+# the start of the ROM of a 48K Spectrum
+check var _rom_row f3 af 11 ff ff c3 cb 11
+wait var _shown ?? 01
+snap select
+press k
+wait var _front 02
+release k
+check var _joystick 00
+snap title
+press s
+wait var _front 00
+release s
+wait var _s+7 03
+wait var _shown ?? 02
+snap space
+press h
+wait var _held 01
+release h
+snap hold
+press s
+wait var _held 00
+release s
+press {SPACE}
+wait var _front 01
+release {SPACE}

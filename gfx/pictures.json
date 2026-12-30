@@ -1,0 +1,282 @@
+{
+ "regions": [
+  {
+   "name": "game",
+   "page": 76,
+   "first": "0x5b00",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 7406,
+     "length": 9216
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "game",
+   "region": "game",
+   "page": 78,
+   "pages": 1,
+   "pictures": [
+    "game"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "sprites",
+   "first": 0,
+   "count": 256
+  }
+ ],
+ "pictures": [
+  {
+   "id": "game/ship",
+   "region": "game",
+   "address": "0x7530",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/boom1",
+   "region": "game",
+   "address": "0x7590",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/boom2",
+   "region": "game",
+   "address": "0x75b0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/boom3",
+   "region": "game",
+   "address": "0x75d0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/boom4",
+   "region": "game",
+   "address": "0x75f0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/rock1",
+   "region": "game",
+   "address": "0x7670",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/rock2",
+   "region": "game",
+   "address": "0x7690",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/rock3",
+   "region": "game",
+   "address": "0x76b0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/rock4",
+   "region": "game",
+   "address": "0x76d0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/man1",
+   "region": "game",
+   "address": "0x76f0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/man2",
+   "region": "game",
+   "address": "0x7710",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/man3",
+   "region": "game",
+   "address": "0x7730",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/alien",
+   "region": "game",
+   "address": "0x7750",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/gem1",
+   "region": "game",
+   "address": "0x7770",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/gem2",
+   "region": "game",
+   "address": "0x7790",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/over",
+   "region": "game",
+   "address": "0x77b0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/enemy1",
+   "region": "game",
+   "address": "0x77d0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/enemy2",
+   "region": "game",
+   "address": "0x77f0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/enemy3",
+   "region": "game",
+   "address": "0x7810",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "game/enemy4",
+   "region": "game",
+   "address": "0x7830",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  }
+ ],
+ "data": [
+  {
+   "id": "pictures",
+   "region": "game",
+   "address": "0x7530",
+   "length": 800
+  },
+  {
+   "id": "maze",
+   "region": "game",
+   "address": "0x7918",
+   "length": 704
+  },
+  {
+   "id": "title",
+   "region": "game",
+   "address": "0x70EE",
+   "length": 198
+  },
+  {
+   "id": "select",
+   "region": "game",
+   "address": "0x7252",
+   "length": 60
+  }
+ ]
+}

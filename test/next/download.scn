@@ -1,0 +1,12 @@
+# With no tape on the card, the program downloads it from the real server.
+put $SW_NEX /sw/StarWarrior.nex
+autostart CD "/sw"
+autostart .nexload StarWarrior.nex
+live cdn.nextbestnetwork.com
+map $SW_MAP
+steps
+wait basic 30
+noreset machine
+limit 120
+wait var _front 01
+check var _scenes_bad 00

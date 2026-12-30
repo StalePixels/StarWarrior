@@ -1,0 +1,20 @@
+# A whole game with the keys of a trace: see same.lua.
+put $SW_NEX /sw/StarWarrior.nex
+put $SW_TAPE /sw/TAPE.TZX
+autostart CD "/sw"
+autostart MOVE "TAPE.TZX" TO "Star Warrior (Currys).tzx"
+autostart .nexload StarWarrior.nex
+no-network
+mame -nothrottle
+map $SW_MAP
+steps
+wait basic 40
+wait var _front 01
+press k
+wait var _front 02
+release k
+press s
+wait var _front 00
+release s
+limit 900
+wait file $SW_OUT 1 END
